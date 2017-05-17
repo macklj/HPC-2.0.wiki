@@ -2,10 +2,10 @@
 
 1. Stateless Clients
 2. Cluster Manager Suite
-*      CMU
-*      xCat
-*      Bright
-*      Others
+1.      CMU
+1.      xCat
+1.      Bright
+1.      Others
 3. Does Jax have needs for a different scheduler?
 *      In parallel with Torque?
 *      Temporary use cases? ie. PacBio/SGE
